@@ -132,7 +132,7 @@ const config = {
               },
               {
                 label: 'Github',
-                href: 'https://github.com/vacp2p',
+                href: 'https://github.com/iftech',
               },
             ],
           },
