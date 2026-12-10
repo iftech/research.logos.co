@@ -63,19 +63,6 @@ By rigorously testing project implementations against defined specifications, QA
 QA's proactive approach to identifying and reporting bugs ensures that any issues are addressed promptly, enhancing the overall quality and reliability of the software.
 Through meticulous testing and quality assurance processes, the QA Service Unit ensures that IFT projects deliver robust and high-performing software solutions.
 
-## Smart Contracts (SC)
-
-Logos Research's Smart Contracts service unit specialises in developing, maintaining, and auditing smart contracts for IFT projects.
-The unit ensures all smart contracts are robust, secure, and aligned with project requirements.
-It enhances existing smart contracts and develops new ones using [Certora](https://www.certora.com/) formal verification rules,
-a cutting-edge approach that mathematically proves contract adherence to intended specifications.
-
-The SC unit designs and implements smart contracts tailored to the unique needs of Logos and other IFT projects,
-guaranteeing they function as intended and remain current with evolving project requirements.
-By leveraging tools like the Certora Prover, the team can detect rare and hard-to-find bugs,
-providing the widest possible coverage for smart contract security.
-This approach not only ensures the integrity of the contracts but also streamlines operations and reduces potential risks for Logos and the IFT.
-
 ## Nim
 
 With the IFT's extensive use of the [Nim](https://nim-lang.org/) ecosystem,
