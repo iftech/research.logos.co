@@ -7,7 +7,7 @@ hide_table_of_contents: true
 
 Logos R&D Service Units are integral to supporting [IFT](https://free.technology) projects by researching and developing base components
 and secure, unbiased protocols.
-They implement them in software artefacts like [nim-libp2p](https://github.com/status-im/nim-libp2p) and [Zerokit](https://github.com/vacp2p/zerokit).
+They implement them in software artefacts like [nim-libp2p](https://github.com/iftech/nim-libp2p) and [Zerokit](https://github.com/vacp2p/zerokit).
 These artefacts are designed to be readily usable by projects and accessible to the broader community beyond Logos.
 
 In addition to developing these base components and protocols,
@@ -86,39 +86,32 @@ The Nim unit further plans to maintain core libraries developed by IFT, such as 
 The mandate of the Nim unit also includes providing support to Logos and IFT projects regarding the use of Nim,
 identifying and addressing specific project needs and demands related to the Nim ecosystem.
 
-## Applied Cryptography & ZK (ACZ)
-
-The Applied Cryptography & ZK (ACZ) R&D service unit works on cryptographic solutions,
-zero-knowledge (ZK) proofs and argument systems, as well as network security protocols.
-The unit mainly works on base components, protocols, and their implementations.
-These include:
-
-* RLN ([RLNv1](https://rfc.vac.dev/vac/32/rln-v1), [RLNv2](https://rfc.vac.dev/vac/raw/rln-v2), [RLNv3](https://vac.dev/rlog/rln-v3)) and
-* its backend implementation [Zerokit](https://github.com/vacp2p/zerokit),
-* a decentralised version of MLS,
-* a libp2p-mix protocol,
-* as well as noise protocol channels and other cryptography-related aspects.
-
-By leveraging state-of-the-art cryptographic and network security technologies, ACZ enhances the security, privacy, and trustworthiness of IFT projects,
-contributing significantly to the integrity and resilience of the decentralised web ecosystem.
-Research in ACZ has given rise to the [incubator project](/vips) Logos Execution Environment.
-
 ## RFC
 
 The Logos Research RFC unit serves as a vital cornerstone in the IFT,
-taking on the responsibility of shepherding and editing [specifications](https://rfc.vac.dev/) for Logos and other IFT projects.
+taking on the responsibility of shepherding and editing [specifications](https://lip.logos.co/) for Logos and other IFT projects.
 By meticulously crafting and overseeing these specifications,
 the Logos Research RFC unit acts as a linchpin for ensuring standardised and interoperable protocols within the IFT ecosystem
 The RFC unit's expertise and attention to detail contribute to a cohesive and collaborative environment,
 facilitating seamless integration and advancement of decentralised technologies
 throughout the IFT and beyond.
 
-## Security
+## Security Audits
 
-The Logos Research Security service unit provides comprehensive support to IFT projects by conducting security audits
+The Logos Research Security Audits service unit provides comprehensive support to IFT projects by conducting security audits
 and helping develop robust security plans.
 In addition to assisting IFT projects,
 the security team also supports other IFT services by offering expert guidance on security best practices and risk-management strategies.
 This collaborative approach ensures that all aspects of the IFT ecosystem benefit from enhanced security measures.
 By identifying potential vulnerabilities, assessing risks, and implementing effective security solutions tailored to specific needs,
 the Logos Research Security service unit plays a crucial role in strengthening the overall security posture of the IFT.
+
+## Web
+
+The Web service unit specializes in developing user-facing web experiences, developer tools, and digital interfaces that expose and amplify the work of IFT projects and other service units.
+
+The unit focuses on developing reusable UI component libraries, web applications, dApp interfaces, browser extensions, APIs, privacy-preserving monitoring and internationalization that power communities and enable external contributions across the IFT ecosystem. The unit also aims to experiment with cutting-edge web technologies to push the boundaries of what’s possible in decentralized web applications, ensuring IFT projects maintain a coherent brand identity and exceptional user experience.
+
+## Business Intelligence (BI)
+
+The BI service unit is responsible for providing Data to the various IFT Projects. The teams extracts, transform and create visualization according to the request of each team. Additionally, it handle the RAG CaaS to ingest map the internal knowledge of IFTs teams.
