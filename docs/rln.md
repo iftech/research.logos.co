@@ -44,11 +44,11 @@ Core components:
 ### Docs
 
 - [PSE RLN Notion](https://www.notion.so/1ced57e8dd7e809fae70dce3a4061118?pvs=21)
-- [RLNv3 Blogpost](https://vac.dev/rlog/rln-v3)
-- [RLNv2 RFC](https://rfc.vac.dev/vac/raw/rln-v2)
-- [RLNv1 RFC (begin here!)](https://rfc.vac.dev/vac/32/rln-v1)
+- [RLNv3 Blogpost](https://research.logos.co/rlog/rln-v3)
+- [RLNv2 RFC](https://lip.logos.co/anoncomms/raw/rln-v2.html)
+- [RLNv1 RFC (begin here!)](https://lip.logos.co/anoncomms/draft/32/rln-v1.html)
 - [RLN github.io](https://rate-limiting-nullifier.github.io/rln-docs/)
-- [RLN in Waku](https://vac.dev/rlog/rln-anonymous-dos-prevention)
+- [RLN in Waku](https://research.logos.co/rlog/rln-anonymous-dos-prevention)
 - [RLN workshop](https://hackmd.io/rAdKbOfvQIqT5F_8QOvEFQ?both)
 
 ### Implementations

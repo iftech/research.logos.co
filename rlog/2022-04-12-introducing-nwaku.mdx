@@ -56,7 +56,7 @@ that explicitly links the client to both the Waku set of protocols and the Nim l
 The initial implementation of Waku v2 demonstrated how the suite of protocols can be applied
 to form a generalized, peer-to-peer messaging network,
 while addressing a wide range of adaptive requirements.
-This allowed us to lift several protocol [specifications](https://rfc.vac.dev/) from `raw` to `draft` status,
+This allowed us to lift several protocol [specifications](https://lip.logos.co/) from `raw` to `draft` status,
 indicating that a reference implementation exists for each.
 However, as internal dogfooding increased and more external applications started using `nwaku`,
 we stepped up our focus on the client's stability and performance.
@@ -128,7 +128,7 @@ It is enabled in a `nwaku` node by default.
 
 This is a DHT-based discovery mechanism adapted to store and relay _node records_.
 Our implementation is based on [Ethereum's Discovery v5 protocol](https://github.com/ethereum/devp2p/blob/fa6428ada7385c13551873b2ae6ad2457c228eb8/discv5/discv5-theory.md)
-with some [minor modifications](https://rfc.vac.dev/waku/standards/core/33/discv5) to isolate our discovery network from that of Ethereum.
+with some [minor modifications](https://lip.logos.co/messaging/core/draft/33/discv5.html) to isolate our discovery network from that of Ethereum.
 The decision to separate the Waku Discovery v5 network from Ethereum's was made on considerations of lookup efficiency.
 This comes at a possible tradeoff in network resilience.
 We are considering merging with the Ethereum Discovery v5 network in future,
@@ -137,8 +137,8 @@ or even implement a hybrid solution.
 
 ## 5. Spam protection using RLN
 
-An early addition to our suite of protocols was [an extension of `11/WAKU-RELAY`](https://rfc.vac.dev/vac/32/rln-v1)
-that provided spam protection using [Rate Limiting Nullifiers (RLN)](https://rfc.vac.dev/vac/32/rln-v1).
+An early addition to our suite of protocols was [an extension of `11/WAKU-RELAY`](https://lip.logos.co/anoncomms/draft/32/rln-v1.html)
+that provided spam protection using [Rate Limiting Nullifiers (RLN)](https://lip.logos.co/anoncomms/draft/32/rln-v1.html).
 The `nwaku` client now contains a working demonstration and integration of RLN relay.
 Check out [this tutorial](https://github.com/status-im/nim-waku/blob/ee96705c7fbe4063b780ac43b7edee2f6c4e351b/docs/tutorial/rln-chat2-live-testnet.md) to see the protocol in action using a toy chat application built on `nwaku`.
 We'd love for people to join us in dogfooding RLN spam protection as part of our operator incentive testnet.
@@ -264,9 +264,9 @@ You can also view the changelog for past releases [here](https://github.com/stat
 
 ## References
 
-- [17/WAKU-RLN-RELAY](https://rfc.vac.dev/waku/standards/core/17/rln-relay)
-- [32/RLN](https://rfc.vac.dev/vac/32/rln-v1)
-- [33/WAKU2-DISCV5](https://rfc.vac.dev/waku/standards/core/33/discv5)
+- [17/WAKU-RLN-RELAY](https://lip.logos.co/messaging/core/draft/17/rln-relay.html)
+- [32/RLN](https://lip.logos.co/anoncomms/draft/32/rln-v1.html)
+- [33/WAKU2-DISCV5](https://lip.logos.co/messaging/core/draft/33/discv5.html)
 - [Capabilities advertising](https://github.com/vacp2p/rfc/issues/429)
 - [Configuring a domain name](https://github.com/status-im/nim-waku/tree/d2fccb5220144893f994a67f2cc26661247f101f/waku/v2#configuring-a-domain-name)
 - [Conversational security](https://github.com/vacp2p/research/issues/97)
@@ -286,7 +286,7 @@ You can also view the changelog for past releases [here](https://github.com/stat
 - [Logos Research `<3` ZK](https://forum.research.logos.co/t/vac-3-zk/97)
 - [Logos Research About page](https://research.logos.co/#about)
 - [Logos Research Research log](https://research.logos.co/research-log/)
-- [Logos Research RFC site](https://rfc.vac.dev/)
+- [Logos Research RFC site](https://lip.logos.co/)
 - [Logos Research Sustainability and Business Workshop](https://forum.research.logos.co/t/vac-sustainability-and-business-workshop/)
 - [Waku Update](/waku-update)
 - [Waku v1 vs Waku v2: Bandwidth Comparison](/waku-v1-v2-bandwidth-comparison)

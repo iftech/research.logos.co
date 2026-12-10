@@ -13,7 +13,7 @@ We offer support in various ways, including direct assistance where projects can
 This approach is particularly beneficial when the developed components have potential applications across multiple projects,
 maximising the value and efficiency of our work.
 
-Part of our work is conducting applied [research](/research) that drives the development of cutting-edge protocols, libraries, [specifications](https://rfc.vac.dev/), and publications.
+Part of our work is conducting applied [research](/research) that drives the development of cutting-edge protocols, libraries, [specifications](https://lip.logos.co/), and publications.
 Our dual approach combines hands-on development with in-depth research, allowing us to create robust solutions tailored to the needs of the Logos ecosystem, IFT projects, and decentralised technologies in general.
 
 Logos Research maintains an active [forum](https://forum.research.logos.co/) and research platform, fostering collaboration and knowledge exchange within the broader community.

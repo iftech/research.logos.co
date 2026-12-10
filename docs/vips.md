@@ -11,7 +11,7 @@ The incubator projects operate within Logos Research, leveraging the expertise a
 
 ## Logos Execution Environment
 
-[Logos Execution Environment](https://vac.dev/rlog/Nescience-state-separation-architecture) focuses on developing a state-separation architecture.
+[Logos Execution Environment](https://research.logos.co/rlog/Nescience-state-separation-architecture) focuses on developing a state-separation architecture.
 It enables privacy-preserving computing, which holds significant importance for [Logos](https://logos.co/) and other IFT projects.
 
 
