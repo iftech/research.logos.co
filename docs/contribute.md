@@ -18,8 +18,8 @@ Also, see our [current job openings](https://jobs.status.im/?search=Vac).
 We are interested in both research and code contributions.
 
 <!-- For research contributions, -->
-<!-- see our [open research problems page](https://vac.dev/open-problems), -->
-<!-- or browse our [research areas](https://vac.dev/research-areas). -->
+<!-- see our [open research problems page](https://research.logos.co/open-problems), -->
+<!-- or browse our [research areas](https://research.logos.co/research-areas). -->
 
 For code contributions, see our "good first issue" lists for various Vac-related code bases:
 

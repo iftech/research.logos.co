@@ -16,7 +16,7 @@ Introducing and discussing ambient peer discovery methods currently used by Waku
 
 {/* truncate */}
 
-[Waku v2](https://rfc.vac.dev/waku/standards/core/10/waku2) comprises a set of modular protocols for secure, privacy preserving communication.
+[Waku v2](https://lip.logos.co/waku/standards/core/10/waku2) comprises a set of modular protocols for secure, privacy preserving communication.
 Avoiding centralization, these protocols exchange messages over a P2P network layer.
 In order to build a P2P network, participating nodes first have to discover peers within this network.
 This is where [_ambient peer discovery_](https://docs.libp2p.io/concepts/publish-subscribe/#discovery) comes into play:
@@ -85,7 +85,7 @@ node list management can be delegated to various DNS zones managed by other enti
 
 A much more dynamic method of ambient peer discovery is [Discovery v5](https://github.com/ethereum/devp2p/blob/6b0abc3d956a626c28dce1307ee9f546db17b6bd/discv5/discv5.md), which is Ethereum's peer discovery protocol.
 It is based on the [Kademlia](https://en.wikipedia.org/wiki/Kademlia) distributed hashtable (DHT).
-An [introduction to discv5 and its history](https://research.logos.co/kademlia-to-discv5), and a [discv5 Waku v2 feasibility study](https://vac.dev/feasibility-discv5)
+An [introduction to discv5 and its history](https://research.logos.co/kademlia-to-discv5), and a [discv5 Waku v2 feasibility study](https://research.logos.co/feasibility-discv5)
 can be found in previous posts on this research log.
 
 We use Discovery v5 as an ambient peer discovery method for Waku v2 because it is decentralized, efficient, actively researched, and has web3 as its main application area.
@@ -186,7 +186,7 @@ Our current solution and future plans for solving this issue are covered in the 
 
 ### Simple Solution: Separate Discovery Network
 
-The simple solution we currently use for [Waku v2 discv5](https://rfc.vac.dev/waku/standards/core/33/discv5) is a separate discv5 network.
+The simple solution we currently use for [Waku v2 discv5](https://lip.logos.co/waku/standards/core/33/discv5) is a separate discv5 network.
 All (well behaving) nodes in this network support Waku v2, resulting in a very high query efficiency.
 However, this solution reduces resilience because the difficulty of attacking a DHT scales with the number of participating nodes.
 
@@ -268,7 +268,7 @@ The new peer exchange protocol can be seen as a simple replacement for the [Rend
 While the rendezvous protocol involves nodes registering at rendezvous peers, the peer exchange protocol simply allows nodes to ask any peer for a list of peers (with a certain set of capabilities).
 Rendezvous tends to introduce centralized elements as rendezvous peers have a super-peer role.
 
-In the future, we will investigate resource usage of [Waku v2 discv5](https://rfc.vac.dev/spec/33/) and provide suggestions for minimal resources nodes should have to run discv5 satisfactory.
+In the future, we will investigate resource usage of [Waku v2 discv5](https://lip.logos.co/spec/33/) and provide suggestions for minimal resources nodes should have to run discv5 satisfactory.
 
 ## Further Protocols Related to Discovery
 
@@ -338,7 +338,7 @@ To mitigate information leakage by transmitting peer lists, we plan to only repl
 
 ## References
 
-- [Waku v2](https://rfc.vac.dev/waku/standards/core/10/waku2)
+- [Waku v2](https://lip.logos.co/waku/standards/core/10/waku2)
 - [libp2p gossipsub](https://github.com/libp2p/specs/blob/10712c55ab309086a52eec7d25f294df4fa96528/pubsub/gossipsub/README.md)
 - [unstructured P2P network](https://en.wikipedia.org/wiki/Peer-to-peer#Unstructured_networks)
 - [ambient peer discovery](https://docs.libp2p.io/concepts/publish-subscribe/#discovery)
@@ -357,7 +357,7 @@ To mitigate information leakage by transmitting peer lists, we plan to only repl
 - [Discv5 vs Sybil and eclipse attacks](https://github.com/ethereum/devp2p/blob/6b0abc3d956a626c28dce1307ee9f546db17b6bd/discv5/discv5-rationale.md#sybil-and-eclipse-attacks)
 - [peer exchange idea](https://github.com/libp2p/specs/issues/222)
 - [Rendezvous protocol](https://github.com/libp2p/specs/blob/10712c55ab309086a52eec7d25f294df4fa96528/rendezvous/README.md)
-- [Waku v2 discv5](https://rfc.vac.dev/waku/standards/core/33/discv5)
+- [Waku v2 discv5](https://lip.logos.co/waku/standards/core/33/discv5)
 - [Gossipsub peer exchange](https://github.com/libp2p/specs/blob/10712c55ab309086a52eec7d25f294df4fa96528/pubsub/gossipsub/gossipsub-v1.1.md#prune-backoff-and-peer-exchange)
 - [NAT traversal](https://docs.libp2p.io/concepts/nat/)
 - [UPnP](https://en.wikipedia.org/wiki/Universal_Plug_and_Play)
