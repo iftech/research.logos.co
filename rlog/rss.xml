@@ -89,7 +89,7 @@ This enables flexible and efficient communication patterns in a decentralized en
 that can work with any delivery service (DS) meeting a minimal set of requirements.
 In this post, we highlight its integration with <a href="https://waku.org/" target="_blank" rel="noopener noreferrer">Waku</a> as the messaging protocol,
 while emphasizing that de-MLS itself remains agnostic to the underlying DS.
-Further technical details can be found in the <a href="https://rfc.vac.dev/vac/raw/eth-mls-offchain" target="_blank" rel="noopener noreferrer">de-MLS RFC</a>.</p>
+Further technical details can be found in the <a href="https://lip.logos.co/anoncomms/raw/decentralized-mls-offchain-consensus.html" target="_blank" rel="noopener noreferrer">de-MLS RFC</a>.</p>
 <p>Decentralization is achieved not only at the delivery service (DS) level
 but also within the authentication service (AS).
 Multiple special nodes named Steward in the group serve as authorized identities to authenticate users
@@ -1414,13 +1414,13 @@ and understanding its strengths and weaknesses.</p>
 <ul>
 <li>ZkVM exploration and benchmarks<!-- -->
 <ul>
-<li>Published <a href="https://vac.dev/rlog/zkVM-explorations/" target="_blank" rel="noopener noreferrer">deep reviews of 23 existing zkVMs</a></li>
-<li><a href="https://vac.dev/rlog/zkVM-testing/" target="_blank" rel="noopener noreferrer">Benchmarked the performance of the six zkVMs</a> that best fit Nescience</li>
+<li>Published <a href="https://research.logos.co/rlog/zkVM-explorations/" target="_blank" rel="noopener noreferrer">deep reviews of 23 existing zkVMs</a></li>
+<li><a href="https://research.logos.co/rlog/zkVM-testing/" target="_blank" rel="noopener noreferrer">Benchmarked the performance of the six zkVMs</a> that best fit Nescience</li>
 </ul>
 </li>
 <li>Defined the NSSA architecture<!-- -->
 <ul>
-<li>Brought clarity to NSSA’s design and explained the system’s architecture <a href="https://vac.dev/rlog/Nescience-state-separation-architecture/" target="_blank" rel="noopener noreferrer">in a lengthy exploratory blog post</a></li>
+<li>Brought clarity to NSSA’s design and explained the system’s architecture <a href="https://research.logos.co/rlog/Nescience-state-separation-architecture/" target="_blank" rel="noopener noreferrer">in a lengthy exploratory blog post</a></li>
 </ul>
 </li>
 <li>Built the sandboxed testnet<!-- -->
@@ -1493,7 +1493,7 @@ The unit acts as a linchpin for ensuring standardized and interoperable protocol
 <li>Continue to implement RFC culture across the IFT ecosystem</li>
 <li>Broaden the number of RFCs produced
 – particularly for IFT portfolio projects nearing public releases</li>
-<li>Include new projects with the <a href="https://rfc.vac.dev/" target="_blank" rel="noopener noreferrer">rfc-index</a></li>
+<li>Include new projects with the <a href="https://lip.logos.co/" target="_blank" rel="noopener noreferrer">rfc-index</a></li>
 <li>Encourage external projects requiring RFCs to establish relationships with the service unit</li>
 </ul>
 <h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="applied-cryptography-and-zk-acz">Applied Cryptography and ZK (ACZ)<a href="https://research.logos.co/rlog/2024-recap#applied-cryptography-and-zk-acz" class="hash-link" aria-label="Direct link to Applied Cryptography and ZK (ACZ)" title="Direct link to Applied Cryptography and ZK (ACZ)">​</a></h2>
@@ -1512,8 +1512,8 @@ and <a href="https://github.com/vacp2p/zerokit/releases/tag/v0.5.0" target="_bla
 and <a href="https://github.com/vacp2p/stealth-address-kit/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">v0.1.0</a></li>
 <li>Published:<!-- -->
 <ul>
-<li><a href="https://vac.dev/rlog/rln-light-verifiers/" target="_blank" rel="noopener noreferrer">Verifying RLN Proofs in Light Clients with Subtrees</a></li>
-<li><a href="https://vac.dev/rlog/rln-v3/" target="_blank" rel="noopener noreferrer">RLN-v3: Towards a Flexible and Cost-Efficient Implementation</a></li>
+<li><a href="https://research.logos.co/rlog/rln-light-verifiers/" target="_blank" rel="noopener noreferrer">Verifying RLN Proofs in Light Clients with Subtrees</a></li>
+<li><a href="https://research.logos.co/rlog/rln-v3/" target="_blank" rel="noopener noreferrer">RLN-v3: Towards a Flexible and Cost-Efficient Implementation</a></li>
 </ul>
 </li>
 </ul>
@@ -1534,7 +1534,7 @@ and develops nim-libp2p, improves the libp2p GossipSub protocol, and assists IFT
 <li>Analysis and work on libp2p GossipSub improvements</li>
 <li>Published:<!-- -->
 <ul>
-<li><a href="https://vac.dev/rlog/gsub-idontwant-perf-eval/" target="_blank" rel="noopener noreferrer">Libp2p GossipSub IDONTWANT Message Performance Impact</a></li>
+<li><a href="https://research.logos.co/rlog/gsub-idontwant-perf-eval/" target="_blank" rel="noopener noreferrer">Libp2p GossipSub IDONTWANT Message Performance Impact</a></li>
 </ul>
 </li>
 <li>PR to libp2p specifications about specific lib2p GossipSub improvements we researched and tested <a href="https://github.com/libp2p/specs/pull/654" target="_blank" rel="noopener noreferrer">https://github.com/libp2p/specs/pull/654</a></li>
@@ -4384,7 +4384,7 @@ However, an append that does not require any shuffling in a Cuckoo filter can be
 Cuckoo filters make up for these disadvantages with quicker query time and the ability to delete entries.
 Further, the probability of false positives in Cuckoo filters is lower than the probability of false positives in Bloom filters.</p>
 <h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="combining-filters-with-rln">Combining Filters with RLN<a href="https://research.logos.co/rlog/vac101-membership-with-bloom-filters-and-cuckoo-filters#combining-filters-with-rln" class="hash-link" aria-label="Direct link to Combining Filters with RLN" title="Direct link to Combining Filters with RLN">​</a></h2>
-<p>In a series of posts (<a href="https://research.logos.co/rlog/rln-anonymous-dos-prevention" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://vac.dev/rlog/rln-v3/" target="_blank" rel="noopener noreferrer">2</a>,<a href="https://vac.dev/rlog/rln-light-verifiers" target="_blank" rel="noopener noreferrer">3</a>),
+<p>In a series of posts (<a href="https://research.logos.co/rlog/rln-anonymous-dos-prevention" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://research.logos.co/rlog/rln-v3/" target="_blank" rel="noopener noreferrer">2</a>,<a href="https://research.logos.co/rlog/rln-light-verifiers" target="_blank" rel="noopener noreferrer">3</a>),
 various versons of rate limiting nullifiers (RLN) that are used by Waku has been discussed.
 RLN uses a sparse Merkle tree for the membership set.
 The computational power required to construct the Merkle tree prevent light clients from participating in verifying membership proofs.
@@ -4586,8 +4586,8 @@ It enhances the user's flexibility in setting their message limits and cost-opti
 <li><a href="https://docs.gnark.consensys.io/" target="_blank" rel="noopener noreferrer">Gnark</a></li>
 <li><a href="https://eprint.iacr.org/2019/458.pdf" target="_blank" rel="noopener noreferrer">Poseidon Hash</a></li>
 <li><a href="https://github.com/vacp2p/zerokit" target="_blank" rel="noopener noreferrer">Zerokit</a></li>
-<li><a href="https://rfc.vac.dev/vac/32/rln-v1" target="_blank" rel="noopener noreferrer">RLN-v1 RFC</a></li>
-<li><a href="https://rfc.vac.dev/vac/raw/rln-v2" target="_blank" rel="noopener noreferrer">RLN-v2 RFC</a></li>
+<li><a href="https://lip.logos.co/anoncomms/draft/32/rln-v1.html" target="_blank" rel="noopener noreferrer">RLN-v1 RFC</a></li>
+<li><a href="https://lip.logos.co/anoncomms/raw/rln-v2.html" target="_blank" rel="noopener noreferrer">RLN-v2 RFC</a></li>
 <li><a href="https://waku.org/" target="_blank" rel="noopener noreferrer">Waku</a></li>
 </ul>]]></content:encoded>
         </item>
@@ -4701,8 +4701,8 @@ Consequently, it allows for a more scalable and efficient RLN verifier.</p>
 <ul>
 <li><a href="https://github.com/rate-limiting-nullifier/circom-rln" target="_blank" rel="noopener noreferrer">RLN Circuits</a></li>
 <li><a href="https://github.com/vacp2p/zerokit" target="_blank" rel="noopener noreferrer">Zerokit</a></li>
-<li><a href="https://rfc.vac.dev/vac/32/rln-v1" target="_blank" rel="noopener noreferrer">RLN-V1 RFC</a></li>
-<li><a href="https://rfc.vac.dev/vac/raw/rln-v2" target="_blank" rel="noopener noreferrer">RLN-V2 RFC</a></li>
+<li><a href="https://lip.logos.co/anoncomms/draft/32/rln-v1.html" target="_blank" rel="noopener noreferrer">RLN-V1 RFC</a></li>
+<li><a href="https://lip.logos.co/anoncomms/raw/rln-v2.html" target="_blank" rel="noopener noreferrer">RLN-V2 RFC</a></li>
 <li><a href="https://hackmd.io/7cBCMU5hS5OYv8PTaW2wAQ?view" target="_blank" rel="noopener noreferrer">RLN Implementers guide</a></li>
 <li><a href="https://research.logos.co/rlog/rln-anonymous-dos-prevention" target="_blank" rel="noopener noreferrer">Strengthening Anonymous DoS Prevention with Rate Limiting Nullifiers in Waku</a></li>
 </ul>]]></content:encoded>
@@ -4790,7 +4790,7 @@ Denial of Service (DoS) vulnerabilities are very common, and must be addressed t
 <p>Both IP and KYC logging prevent systems from being truly anonymous, and hence, cannot be used as a valid DoS prevention mechanism for Waku.</p>
 <p>RLN can be used as an alternative, which provides the best of both worlds, i.e a permissioned membership set, as well as anonymous signaling.
 However, we are bound by k-anonymity rules of the membership set.</p>
-<p><a href="https://rfc.vac.dev/waku/standards/core/17/rln-relay" target="_blank" rel="noopener noreferrer">Waku-RLN-Relay</a> is a <a href="https://libp2p.io/" target="_blank" rel="noopener noreferrer">libp2p</a> pubsub validator that verifies if a proof attached to a given message is valid.
+<p><a href="https://lip.logos.co/messaging/core/draft/17/rln-relay.html" target="_blank" rel="noopener noreferrer">Waku-RLN-Relay</a> is a <a href="https://libp2p.io/" target="_blank" rel="noopener noreferrer">libp2p</a> pubsub validator that verifies if a proof attached to a given message is valid.
 In case the proof is valid, the message is relayed.</p>
 <h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="performance-analysis">Performance analysis<a href="https://research.logos.co/rlog/rln-anonymous-dos-prevention#performance-analysis" class="hash-link" aria-label="Direct link to Performance analysis" title="Direct link to Performance analysis">​</a></h2>
 <blockquote>
@@ -4856,8 +4856,8 @@ which provides step-by-step instructions on how to run Waku-RLN-Relay.</p>
 <ul>
 <li><a href="https://github.com/rate-limiting-nullifier/circom-rln" target="_blank" rel="noopener noreferrer">RLN Circuits</a></li>
 <li><a href="https://github.com/vacp2p/zerokit" target="_blank" rel="noopener noreferrer">Zerokit</a></li>
-<li><a href="https://rfc.vac.dev/vac/32/rln-v1" target="_blank" rel="noopener noreferrer">RLN-V1 RFC</a></li>
-<li><a href="https://rfc.vac.dev/vac/raw/rln-v2" target="_blank" rel="noopener noreferrer">RLN-V2 RFC</a></li>
+<li><a href="https://lip.logos.co/anoncomms/draft/32/rln-v1.html" target="_blank" rel="noopener noreferrer">RLN-V1 RFC</a></li>
+<li><a href="https://lip.logos.co/anoncomms/raw/rln-v2.html" target="_blank" rel="noopener noreferrer">RLN-V2 RFC</a></li>
 <li><a href="https://hackmd.io/7cBCMU5hS5OYv8PTaW2wAQ?view" target="_blank" rel="noopener noreferrer">RLN Implementers guide</a></li>
 <li><a href="https://eprint.iacr.org/2016/260.pdf" target="_blank" rel="noopener noreferrer">groth16</a></li>
 <li><a href="https://eprint.iacr.org/2013/879.pdf" target="_blank" rel="noopener noreferrer">bn254</a></li>
@@ -5498,7 +5498,7 @@ external verification, incentivization, and cost-effective verification over exe
 </ul>
 </li>
 <li>
-<p>Solutions<sup><a href="https://research.logos.co/rlog/Nescience-A-zkVM-leveraging-hiding-properties#user-content-fn-1-68e525" id="user-content-fnref-1-68e525" data-footnote-ref="true" aria-describedby="footnote-label">1</a></sup>:</p>
+<p>Solutions<sup><a href="https://research.logos.co/rlog/Nescience-A-zkVM-leveraging-hiding-properties#user-content-fn-1-6b2892" id="user-content-fnref-1-6b2892" data-footnote-ref="true" aria-describedby="footnote-label">1</a></sup>:</p>
 <ul>
 <li>
 <p>Implement a dynamic reward system that adjusts based on network metrics and provers' performance.</p>
@@ -5808,7 +5808,7 @@ This intricate balance, while challenging, aims to fortify our system against po
 <!-- -->
 <section data-footnotes="true" class="footnotes"><h2 class="anchor anchorWithHideOnScrollNavbar_WYt5 sr-only" id="footnote-label">Footnotes<a href="https://research.logos.co/rlog/Nescience-A-zkVM-leveraging-hiding-properties#footnote-label" class="hash-link" aria-label="Direct link to Footnotes" title="Direct link to Footnotes">​</a></h2>
 <ol>
-<li id="user-content-fn-1-68e525">
+<li id="user-content-fn-1-6b2892">
 <p>Incentive Mechanisms:</p>
 <ul>
 <li>
@@ -5824,7 +5824,7 @@ Dishonest behavior results in slashing (partial or complete loss) of the staked 
 aligning incentives with the blockchain’s broader consensus mechanism.</p>
 </li>
 </ul>
-<a href="https://research.logos.co/rlog/Nescience-A-zkVM-leveraging-hiding-properties#user-content-fnref-1-68e525" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a>
+<a href="https://research.logos.co/rlog/Nescience-A-zkVM-leveraging-hiding-properties#user-content-fnref-1-6b2892" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a>
 </li>
 </ol>
 </section>]]></content:encoded>
